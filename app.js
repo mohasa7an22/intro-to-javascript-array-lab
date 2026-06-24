@@ -82,7 +82,7 @@ Exercise 7: Using the `slice()` method
 
 Complete Exercise 7 in the space below:
 */
-const yummy = foods.slice(1, 2)
+const yummy = foods.slice(1, 3)
 
 
 console.log('Exercise 7 result:', yummy);
@@ -147,7 +147,7 @@ const nums = [100, 5, 23, 15, 21, 72, 9, 45, 66, 7, 81, 90];
 
 const odds = []
 for(let i = 0; i < nums.length; i++){
-    if(nums [i] %2 ===0){
+    if(nums [i] %2 ===1){
         odds.push(nums [i])
     }
 }
